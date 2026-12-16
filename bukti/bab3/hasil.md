@@ -1,3 +1,5 @@
+# Hasil Bab 3 (laptop Akrom)
+
 ## Waktu pembuatan data
 {
   "generate_csv_tamu": 0.41,
@@ -13,6 +15,7 @@
   "total_detik": 63.12,
   "rows_reservasi": 1000000
 }
+
 ## Uji index 1 juta baris
 {
  "Q1": {
@@ -96,6 +99,7 @@
   }
  }
 }
+
 ## Spesifikasi laptop
 CPU: Intel(R) Core(TM) 5 210H
 RAM (GB): 16
