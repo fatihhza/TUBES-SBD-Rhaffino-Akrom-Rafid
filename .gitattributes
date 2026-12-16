@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.sql text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.jmx text eol=lf
+*.example text eol=lf

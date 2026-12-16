@@ -1,0 +1,10 @@
+node_modules/
+.env
+backup/backup.env
+jmeter/hasil/
+__pycache__/
+*.sql.gz
+jmeter/data/
+jmeter/hasil/
+siapkan_env.ps1
+backup/mysql-backup.cnf
