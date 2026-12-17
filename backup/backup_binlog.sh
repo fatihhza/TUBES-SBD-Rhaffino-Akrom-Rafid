@@ -2,7 +2,7 @@
 source "$(dirname "$0")/common.sh"
 : "${BINLOG_DIR:=/var/lib/mysql}"
 mysql "${MYSQL_OPTS[@]}" -e "FLUSH BINARY LOGS"
-ACTIVE=$(mysql "${MYSQL_OPTS[@]}" -N -e "SHOW MASTER STATUS" | cut -f1)
+ACTIVE=$(mysql "${MYSQL_OPTS[@]}" -N -e "SHOW BINARY LOG STATUS" | cut -f1)
 COUNT=0
 for f in "$BINLOG_DIR"/${BINLOG_BASENAME:-mysql-bin}.[0-9]*; do
   b=$(basename "$f"); [ "$b" = "$ACTIVE" ] && continue

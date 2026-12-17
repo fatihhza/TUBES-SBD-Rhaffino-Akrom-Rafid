@@ -31,8 +31,8 @@ case "${1:-}" in
     ;;
   bencana)
     echo "waktu: $(date '+%F %T')"
-    mysql "${MYSQL_OPTS[@]}" -t -e "SHOW MASTER STATUS"
-    mysql "${MYSQL_OPTS[@]}" -N -e "SHOW MASTER STATUS" | cut -f1,2 > "$STATE/stop_pos.txt"
+    mysql "${MYSQL_OPTS[@]}" -t -e "SHOW BINARY LOG STATUS"
+    mysql "${MYSQL_OPTS[@]}" -N -e "SHOW BINARY LOG STATUS" | cut -f1,2 > "$STATE/stop_pos.txt"
     mysql "${MYSQL_OPTS[@]}" -e "DROP TABLE hotel.pembayaran"
     mysql "${MYSQL_OPTS[@]}" -e "SELECT COUNT(*) FROM hotel.pembayaran" 2>&1 | head -3
     backup/backup_binlog.sh
